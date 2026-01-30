@@ -1,0 +1,25 @@
+# Node/Vite
+node_modules/
+dist/
+.cache/
+.vite/
+
+# Environment and OS
+.env
+.DS_Store
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated pipeline artifacts
+output_*.png
+health_classifier.pkl
+yield_regressor.pkl
+metrics_output.txt
+
+# IDE
+.vscode/
+.idea/

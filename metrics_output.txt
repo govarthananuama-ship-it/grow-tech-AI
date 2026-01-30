@@ -1,0 +1,2 @@
+Health Classification Metrics: {'accuracy': 1.0, 'f1': 1.0}
+Yield Regression Metrics: {'rmse': np.float64(0.20305804293632063), 'r2': 0.9305287132554445}
